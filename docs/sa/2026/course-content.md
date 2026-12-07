@@ -21,7 +21,7 @@ title: SA - 2026 課程內容
 | 11/16 | systemd + journal<br>Docker<br>*Homework 3 Announcement: Web Service* |[systemd](/sa/2026/systemd.pdf)<br>[Docker - Advanced](/sa/2026/Docker_Advanced.pdf)<br>[HW3](/sa/2026/hw3.pdf) |
 | 11/23 | Web<br>Web Service<br>PKI | [Web](/sa/2026/Web.pdf)<br>[Web Service](/sa/2026/Web%20Service.pdf)<br>[PKI](/sa/2026/PKI.pdf) |
 | 11/30 | RightWay 團隊招募<br>The Network File System<br>iSCSI<br>資工系資訊中心招生說明<br>**Kind Remind: Deadline for course withdrawal: 12/4** | [NFS](/sa/2026/NFS.pdf)<br>[iSCSI](/sa/2026/iSCSI.pdf)<br>[資工系資訊中心招生說明](/sa/2026/csit.pdf) |
-| 12/7 | Debian ISO preseed<br>Cloud init<br>Syslog<br>Crowdsec | |
+| 12/7 | Debian ISO preseed<br>Cloud init<br>Syslog<br>Crowdsec | [Debian ISO pressed](/sa/2026/Debian_ISO_preseed.pdf)<br>[Cloud init](/sa/2026/cloud-init.pdf)<br>[Syslog](/sa/2026/Linux_Logging.pdf)<br>[Crowdsec](/sa/2026/CrowdSec.pdf)|
 | 12/14 |  ||
 | 12/21 | 上機考 at 12/20<br>筆試 at 12/21 |  |
 | 12/21 | *Homework 2 Deadline*<br>*Homework 3 Deadline* |  |
